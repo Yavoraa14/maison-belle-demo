@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maison Belle Beauty & Wellness Studio — a premium beauty salon concept by YAVORA DIGITAL.">
+  <title>Maison Belle | Beauty & Wellness Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#292521;--muted:#77716b;--cream:#f8f5f0;--paper:#fffdfa;--rose:#d9aaa0;--rose-dark:#a86f67;--line:#e9e2da}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .announcement{text-align:center;background:#eee6dd;padding:8px 16px;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#62574e}
+    header{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:rgba(255,253,250,.94);position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    .brand{font-family:'Playfair Display',serif;font-size:27px;letter-spacing:1.5px;line-height:1}
+    .brand small{display:block;font:9px 'DM Sans',sans-serif;letter-spacing:3.5px;text-align:center;margin-top:7px;color:var(--muted)}
+    nav{display:flex;gap:29px;align-items:center;font-size:12px;letter-spacing:1px;text-transform:uppercase}
+    nav a:hover{color:var(--rose-dark)}
+    .nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:white;padding:13px 22px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;border:1px solid var(--ink);transition:.25s}
+    .nav-cta:hover,.button:hover{background:var(--rose-dark);border-color:var(--rose-dark)}
+    .menu-toggle{display:none;background:none;border:0;font-size:25px}
+    .hero{min-height:610px;display:grid;grid-template-columns:1fr 1fr;background:var(--cream)}
+    .hero-copy{padding:100px 10% 90px 14%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+    .eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--rose-dark);font-weight:700;margin-bottom:20px}
+    h1,h2,h3{font-family:'Playfair Display',serif;font-weight:400;line-height:1.13}
+    h1{font-size:clamp(48px,5.4vw,76px);max-width:560px}
+    h1 em{color:var(--rose-dark);font-style:italic}
+    .hero-copy p{max-width:420px;color:var(--muted);font-size:14px;margin:24px 0 30px}
+    .hero-image{min-height:610px;background:linear-gradient(0deg,rgba(35,25,20,.08),rgba(35,25,20,.02)),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1400&q=85') center/cover}
+    .hero-note{font-family:'Playfair Display',serif;font-style:italic;color:var(--muted);font-size:13px;margin-top:18px}
+    section{padding:100px 8%}
+    .section-head{text-align:center;max-width:620px;margin:0 auto 48px}
+    .section-head h2{font-size:clamp(36px,4vw,52px);margin-bottom:15px}
+    .section-head p{font-size:14px;color:var(--muted)}
+    .intro{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+    .intro-image{height:500px;background:url('https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1100&q=85') center/cover}
+    .intro-copy h2{font-size:clamp(38px,4vw,54px);margin-bottom:22px}
+    .intro-copy p{color:var(--muted);font-size:14px;margin-bottom:17px}
+    .signature{font-family:'Playfair Display',serif;font-style:italic;font-size:24px;color:var(--rose-dark);margin-top:25px}
+    .services{background:var(--cream)}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service-card{background:var(--paper);padding:34px 28px;border:1px solid var(--line);min-height:220px}
+    .service-number{font-size:11px;letter-spacing:2px;color:var(--rose-dark)}
+    .service-card h3{font-size:27px;margin:23px 0 12px}
+    .service-card p{font-size:13px;color:var(--muted)}
+    .service-card .price{display:block;margin-top:22px;font-size:12px;letter-spacing:1px}
+    .quote-band{background:#e9d9d1;text-align:center;padding:78px 12%}
+    .quote-band blockquote{font-family:'Playfair Display',serif;font-size:clamp(27px,3vw,40px);line-height:1.35;max-width:850px;margin:auto}
+    .quote-band span{display:block;margin-top:20px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+    .gallery-grid{display:grid;grid-template-columns:1.1fr .9fr .9fr;grid-template-rows:220px 220px;gap:14px}
+    .gallery-grid img{width:100%;height:100%;object-fit:cover;display:block}
+    .gallery-grid img:first-child{grid-row:span 2}
+    .booking{background:var(--cream)}
+    .booking-wrap{max-width:850px;margin:auto;background:var(--paper);padding:55px;border:1px solid var(--line);text-align:center}
+    .booking-wrap h2{font-size:45px;margin-bottom:14px}
+    .booking-wrap p{color:var(--muted);font-size:14px;max-width:540px;margin:0 auto 28px}
+    .booking-form{display:grid;grid-template-columns:1fr 1fr;gap:13px;text-align:left}
+    input,select,textarea{width:100%;padding:14px;border:1px solid var(--line);background:#fffdfa;font:13px 'DM Sans',sans-serif;color:var(--ink);outline:none}
+    input:focus,select:focus,textarea:focus{border-color:var(--rose-dark)}
+    textarea{grid-column:span 2;min-height:100px;resize:vertical}
+    .booking-form button{grid-column:span 2;cursor:pointer}
+    footer{background:#292521;color:#f8f5f0;padding:65px 8% 25px}
+    .footer-top{display:grid;grid-template-columns:2fr 1fr 1fr;gap:50px;padding-bottom:45px}
+    footer .brand{font-size:28px}
+    footer p,footer a{font-size:12px;color:#c9c0b8}
+    footer h4{font-size:10px;letter-spacing:2px;text-transform:uppercase;margin-bottom:18px;color:#e5c5bc}
+    .footer-links{display:grid;gap:10px}
+    .copyright{border-top:1px solid #514a44;padding-top:20px;display:flex;justify-content:space-between;gap:20px;font-size:10px;color:#a99f96}
+    .credit{color:#e5c5bc}
+    @media(max-width:850px){header{padding:0 5%}nav{gap:15px;font-size:10px}.hero-copy{padding:75px 8%}.service-grid{grid-template-columns:repeat(2,1fr)}section{padding:75px 6%}}
+    @media(max-width:650px){
+      header{height:72px}.menu-toggle{display:block}nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--paper);padding:22px 7%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}
+      .hero{grid-template-columns:1fr}.hero-copy{padding:75px 8% 55px}.hero-image{min-height:390px}
+      .intro{grid-template-columns:1fr;gap:35px}.intro-image{height:360px}.service-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}.gallery-grid img:first-child{grid-row:auto;grid-column:span 2}
+      .booking-wrap{padding:35px 20px}.booking-wrap h2{font-size:36px}.booking-form{grid-template-columns:1fr}.booking-form textarea,.booking-form button{grid-column:span 1}
+      .footer-top{grid-template-columns:1fr 1fr;gap:30px}.footer-top>div:first-child{grid-column:span 2}.copyright{flex-direction:column}
+    }
+  </style>
+</head>
+<body>
+  <div class="announcement">A little time for yourself · Book your moment of calm</div>
+  <header>
+    <a class="brand" href="#home">MAISON BELLE<small>BEAUTY & WELLNESS</small></a>
+    <button class="menu-toggle" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav>
+      <a href="#about">Our Story</a><a href="#services">Treatments</a><a href="#gallery">The Studio</a><a href="#contact">Contact</a>
+      <a class="nav-cta" href="#booking">Book an Appointment</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" style="padding:0">
+      <div class="hero-copy">
+        <div class="eyebrow">A considered approach to beauty</div>
+        <h1>Feel beautiful.<br><em>Be beautifully</em> you.</h1>
+        <p>A calm, welcoming space for thoughtful treatments, little rituals and a moment that is entirely yours.</p>
+        <a class="button" href="#booking">Discover your moment</a>
+        <div class="hero-note">Your time. Your glow. Your kind of beautiful.</div>
+      </div>
+      <div class="hero-image" role="img" aria-label="Elegant beauty salon interior"></div>
+    </section>
+
+    <section class="intro" id="about">
+      <div class="intro-image" role="img" aria-label="Beauty professional at work"></div>
+      <div class="intro-copy">
+        <div class="eyebrow">Welcome to Maison Belle</div>
+        <h2>Beauty, with a softer touch.</h2>
+        <p>We believe beauty is personal. Our studio is designed to feel like a pause in your day — warm, considered and never rushed.</p>
+        <p>From the first consultation to the final detail, our focus is on thoughtful care, beautiful results and helping you feel your very best.</p>
+        <div class="signature">With care, Maison Belle</div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="section-head">
+        <div class="eyebrow">The treatment edit</div>
+        <h2>A little something for you.</h2>
+        <p>Discover our most-loved services. Every appointment begins with a personal consultation.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><span class="service-number">01 / SKIN</span><h3>Skin Rituals</h3><p>Restorative facials and gentle skin treatments tailored to your needs.</p><span class="price">FROM £45</span></article>
+        <article class="service-card"><span class="service-number">02 / HAIR</span><h3>Hair & Styling</h3><p>Beautiful cuts, polished styling and occasion-ready finishes.</p><span class="price">FROM £35</span></article>
+        <article class="service-card"><span class="service-number">03 / NAILS</span><h3>Nail Atelier</h3><p>Thoughtful manicures, neat finishes and a little everyday luxury.</p><span class="price">FROM £28</span></article>
+        <article class="service-card"><span class="service-number">04 / BROWS</span><h3>Brow & Lash</h3><p>Soft definition and considered details to frame your features.</p><span class="price">FROM £22</span></article>
+        <article class="service-card"><span class="service-number">05 / BODY</span><h3>Body & Wellbeing</h3><p>Unwind with calming treatments designed to help you reset.</p><span class="price">FROM £55</span></article>
+        <article class="service-card"><span class="service-number">06 / BRIDAL</span><h3>Special Occasions</h3><p>Personal beauty preparations for celebrations and meaningful days.</p><span class="price">ENQUIRE FOR DETAILS</span></article>
+      </div>
+    </section>
+
+    <div class="quote-band"><blockquote>“The most beautiful thing you can wear is the confidence of feeling like yourself.”</blockquote><span>The Maison Belle philosophy</span></div>
+
+    <section id="gallery">
+      <div class="section-head"><div class="eyebrow">Inside the studio</div><h2>Made for your moment.</h2><p>A glimpse into our world of quiet details, warm spaces and thoughtful care.</p></div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=900&q=85" alt="Elegant salon styling station">
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=700&q=85" alt="Nail treatment detail">
+        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=700&q=85" alt="Beauty portrait">
+        <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=700&q=85" alt="Beauty products">
+        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=700&q=85" alt="Relaxing spa treatment">
+      </div>
+    </section>
+
+    <section class="booking" id="booking">
+      <div class="booking-wrap">
+        <div class="eyebrow">Your moment starts here</div>
+        <h2>Let's make time for you.</h2>
+        <p>Tell us a little about the appointment you have in mind. Our team will be in touch to confirm availability.</p>
+        <form class="booking-form" onsubmit="sendBooking(event)">
+          <input id="name" placeholder="Your name" required>
+          <input id="phone" placeholder="Phone number" required>
+          <select id="treatment" required><option value="">Choose a treatment</option><option>Skin Rituals</option><option>Hair & Styling</option><option>Nail Atelier</option><option>Brow & Lash</option><option>Body & Wellbeing</option><option>Special Occasions</option></select>
+          <input id="date" type="date" aria-label="Preferred date">
+          <textarea id="message" placeholder="Anything you'd like us to know? (optional)"></textarea>
+          <button class="button" type="submit">Request an appointment</button>
+        </form>
+        <p style="font-size:11px;margin:18px auto 0">Demo booking form — requests open in WhatsApp for this concept website.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-top">
+      <div><a class="brand" href="#home">MAISON BELLE<small>BEAUTY & WELLNESS</small></a><p style="max-width:300px;margin-top:22px">A welcoming beauty studio for thoughtful treatments and a little time just for you.</p></div>
+      <div><h4>Explore</h4><div class="footer-links"><a href="#about">Our Story</a><a href="#services">Treatments</a><a href="#gallery">The Studio</a><a href="#booking">Book Now</a></div></div>
+      <div><h4>Visit us</h4><div class="footer-links"><a href="tel:+440000000000">+44 (0)20 0000 0000</a><a href="mailto:hello@maisonbelle.example">hello@maisonbelle.example</a><span>London, United Kingdom</span><span>Mon – Sat · 9am – 6pm</span></div></div>
+    </div>
+    <div class="copyright"><span>© 2026 Maison Belle Beauty & Wellness. Concept demo.</span><span class="credit">Website concept by YAVORA DIGITAL</span></div>
+  </footer>
+  <script>
+    function sendBooking(event){
+      event.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const phone=document.getElementById('phone').value.trim();
+      const treatment=document.getElementById('treatment').value;
+      const date=document.getElementById('date').value || 'Flexible';
+      const message=document.getElementById('message').value.trim() || 'No additional details';
+      const text=`Hello Maison Belle! I'd like to request an appointment.%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0ATreatment: ${encodeURIComponent(treatment)}%0APreferred date: ${encodeURIComponent(date)}%0ANotes: ${encodeURIComponent(message)}`;
+      alert('This is a demo form. To activate bookings for a real client, replace the demo WhatsApp number in the website code.');
+    }
+  </script>
+</body>
+</html>
